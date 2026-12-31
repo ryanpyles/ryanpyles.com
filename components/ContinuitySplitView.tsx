@@ -11,7 +11,7 @@
  * demo traces both claims back to the two passages that disagree.
  *
  * All data here is illustrative, deterministic sample data from the
- * Liminal 6:17 manuscript — no model runs, nothing is fetched. The point is
+ * Liminal 18:17 manuscript — no model runs, nothing is fetched. The point is
  * the architecture of contextual reasoning, shown honestly, not a live AI
  * result.
  */
@@ -298,7 +298,7 @@ export default function ContinuitySplitView() {
         <span className={styles.legendItem}>
           <span className={[styles.swatch, styles.badgeInferred].join(" ")} /> inferred — derived, no single line
         </span>
-        <span className={styles.legendNote}>Illustrative sample data · Liminal 6:17 · deterministic</span>
+        <span className={styles.legendNote}>Illustrative sample data · Liminal 18:17 · deterministic</span>
       </footer>
     </section>
   );

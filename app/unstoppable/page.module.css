@@ -1,0 +1,42 @@
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.body h2 {
+  font-size: var(--text-xl);
+  margin-top: var(--space-8);
+}
+
+.body p,
+.body li {
+  font-family: var(--font-serif);
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: color-mix(in srgb, var(--color-white) 78%, transparent);
+}
+
+.body ul {
+  padding-left: var(--space-6);
+}
+
+.body li a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vote {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--paper);
+  background: var(--oxide);
+  padding: var(--space-4) var(--space-8);
+}
+
+.body .note {
+  font-size: var(--text-sm);
+}

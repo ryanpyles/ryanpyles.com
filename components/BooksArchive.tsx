@@ -80,7 +80,7 @@ const books: ArchiveBook[] = [
   {
     id: "liminal-617",
     accession: "·",
-    title: "Liminal 6:17",
+    title: "Liminal 18:17",
     author: "Elian Voigt",
     tagline: "A recursive, ergodic novel of consent, systems, and care.",
     artifacts: ["Experimental", "Multi-POV", "Forthcoming"],

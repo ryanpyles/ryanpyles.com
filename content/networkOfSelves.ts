@@ -22,7 +22,7 @@ export const networkNodes: NetworkNode[] = [
       "Declensions of Dark Water",
       "Feast of the Broadcast Saints",
       "Babel Threshold (In Development)",
-      "Liminal 6:17 (Part I)",
+      "Liminal 18:17 (Part I)",
     ],
   },
   {

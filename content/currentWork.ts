@@ -15,7 +15,7 @@ export const currentWork: CurrentWorkItem[] = [
   },
   {
     slug: "liminal-617",
-    title: "Liminal 6:17",
+    title: "Liminal 18:17",
     status: "Part I",
     type: "Literary Horror",
   },

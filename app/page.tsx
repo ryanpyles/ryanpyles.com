@@ -16,6 +16,7 @@ import RotateHint from "@/components/RotateHint";
 import BooksScene from "@/components/BooksScene";
 import ContinuityAtlasScene from "@/components/ContinuityAtlasScene";
 import Reveal from "@/components/Reveal";
+import CampaignNotice from "@/components/CampaignNotice";
 import DeferMount from "@/components/DeferMount";
 import { buildPageMetadata, buildPersonJsonLd, buildOrganizationJsonLd } from "@/lib/metadata";
 import { siteUrl, landingLanguageAlternates } from "@/lib/i18n";
@@ -180,6 +181,8 @@ export default function HomePage() {
           <span>A brighter tomorrow</span>
         </p>
       </section>
+
+      <CampaignNotice />
 
       {/* ── The four disciplines — the multidisciplinary proposition,
            visible immediately. Software, AI, design, language as one

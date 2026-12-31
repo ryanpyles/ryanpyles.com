@@ -189,7 +189,6 @@ export function buildPersonJsonLd(): string {
     // "Ryan J. Pyles" and "Elian Voigt" queries alike.
     alternateName: ["Ryan J. Pyles", "Elian Voigt"],
     url: "https://ryanpyles.com",
-    image: "https://ryanpyles.com/images/portraits/ryan-pyles-studio.jpg",
     sameAs: [
       "https://github.com/ryanpyles",
       "https://www.linkedin.com/in/ryanpyles",

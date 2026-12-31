@@ -131,7 +131,7 @@ export default function AboutPage() {
               src="/images/portraits/ryan-pyles-studio.jpg"
               alt="Ryan J. Pyles seated at a drafting table spread with floor plans, in a concrete-and-timber studio lined with books."
               index="fig. 02"
-              caption="Chicago studio — drafting table, reference library, work in plan."
+              caption="Chicago studio — drafting table, reference library, work in plan. AI-generated portrait."
               aspect="4 / 3"
               sizes="(max-width: 900px) 100vw, 560px"
               className={styles.studioPlate}
@@ -168,7 +168,7 @@ export default function AboutPage() {
               src="/images/portraits/ryan-pyles-figure.jpg"
               alt="A vinyl figure of Ryan Pyles on a desk, standing in front of a monitor showing the same character as an untextured 3D model, with anatomy reference sheets pinned to the wall behind."
               index="fig. 03"
-              caption="Figure study — reference sheets, mesh, packaged object. The same pipeline, run end to end."
+              caption="Figure study — reference sheets, mesh, packaged object. The same pipeline, run end to end. AI-generated image."
               aspect="2 / 3"
               sizes="(max-width: 900px) 100vw, 300px"
               className={styles.figurePlate}

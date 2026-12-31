@@ -91,7 +91,7 @@ export const networkNodes: NetworkNode[] = [
     label: "Corpsman",
     position: [-0.8, -1.1, 0.1],
     description:
-      "US Navy Hospital Corpsman. Fourteen months in Afghanistan. Emergency medicine under pressure. The body as something you have to understand completely, immediately, without sentiment.",
+      "US Navy Hospital Corpsman. Emergency medicine under pressure. The body as something you have to understand completely, immediately, without sentiment.",
     links: [
       "Field Notes: Why restraint only works when something underneath is unstable",
       "Field Notes: A chapter outline is a software diagram with ghosts",

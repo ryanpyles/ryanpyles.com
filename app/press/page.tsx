@@ -5,7 +5,6 @@ import Section from "@/components/Section";
 import PageHeader from "@/components/PageHeader";
 import CopyButton from "@/components/CopyButton";
 import { Ae } from "@/components/Ae";
-import Portrait from "@/components/Portrait";
 import Link from "next/link";
 import press from "@/content/press.json";
 import { campaignLive } from "@/content/campaign";
@@ -38,7 +37,7 @@ export default function PressPage() {
               Media kit — PDF ↓
             </a>
             <a className={styles.download} href="/press/ryan-pyles-media-kit.zip" download>
-              Media kit with portrait, covers and logo — ZIP ↓
+              Media kit with covers and logo — ZIP ↓
             </a>
           </section>
 
@@ -94,36 +93,6 @@ export default function PressPage() {
           </section>
 
           <section className={styles.section}>
-            <h2 className={styles.sectionLabel}>Press Photos</h2>
-            <p className={styles.photoNote}>
-              Cleared for editorial use with credit. Right-click to save, or use
-              the download links beneath each plate.
-            </p>
-
-              <div className={styles.photo}>
-                <Portrait
-                  src="/images/portraits/ryan-pyles-studio.jpg"
-                  alt="Ryan J. Pyles seated at a drafting table spread with floor plans, in a concrete-and-timber studio lined with books."
-                  index="01 · vertical"
-                  caption="Studio portrait — Chicago."
-                  aspect="3 / 4"
-                  sizes="(max-width: 760px) 100vw, 340px"
-                />
-                <a
-                  className={styles.download}
-                  href="/images/portraits/ryan-pyles-studio.jpg"
-                  download="ryan-pyles-studio.jpg"
-                >
-                  Download — JPG, 2000&nbsp;px ↓
-                </a>
-              </div>
-
-            <p className={styles.credit}>
-              Credit line: <span>Courtesy of Ryan J. Pyles / FORM<Ae />TRIX.</span>
-            </p>
-          </section>
-
-          <section className={styles.section}>
             <h2 className={styles.sectionLabel}>Books</h2>
             <ul className={styles.bookList}>
               {press.books.map((b) => (
@@ -137,6 +106,9 @@ export default function PressPage() {
                 </li>
               ))}
             </ul>
+            <a className={styles.download} href={press.authorPage} target="_blank" rel="noopener noreferrer">
+              Elian Voigt on Amazon →
+            </a>
           </section>
 
           <section className={styles.section}>

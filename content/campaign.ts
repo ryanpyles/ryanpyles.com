@@ -1,13 +1,12 @@
 /**
  * Unstoppable Project campaign switch.
  *
- * Everything campaign-related stays hidden until `voteUrl` is set: the
- * homepage announcement, /unstoppable (404), the sitemap entry and the
- * campaign bio on /press. Paste the profile URL from unstoppable-project.org
- * to go live; clear it to take the campaign down.
+ * `voteUrl` drives the homepage announcement, /unstoppable, its sitemap entry
+ * and the campaign bio on /press. To take the campaign down, set the fallback
+ * below to "" and redeploy.
  */
 export const campaign = {
-  voteUrl: process.env.NEXT_PUBLIC_UNSTOPPABLE_VOTE_URL ?? "",
+  voteUrl: process.env.NEXT_PUBLIC_UNSTOPPABLE_VOTE_URL ?? "https://unstoppable-project.org/2026/ryan-6db0",
   year: 2026,
 };
 

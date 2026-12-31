@@ -9,7 +9,7 @@ import styles from "./ContinuityGraph.module.css";
  * edges are typed relations, and an author-only layer can be revealed to
  * show facts deliberately hidden from generation.
  *
- * Data is illustrative and anonymized from Liminal 6:17.
+ * Data is illustrative and anonymized from Liminal 18:17.
  */
 
 type Kind = "state" | "event" | "claim" | "motif" | "contradiction";

@@ -44,6 +44,7 @@ export default function UnstoppablePage() {
           <h2>After you vote</h2>
           <ul>
             <li><a href="https://www.elianvoigt.com" data-track="campaign-books">Read the fiction I publish as Elian Voigt</a></li>
+            <li><a href={press.authorPage} data-track="retailer">Find the books on Amazon</a></li>
             <li><Link href="/projects">See the software I build</Link></li>
             <li><a href="https://www.formaetrix.com" data-track="campaign-studio">Work with my studio, FORMÆTRIX</a></li>
             <li><Link href="/press">Press and media kit</Link></li>

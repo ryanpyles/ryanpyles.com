@@ -7,7 +7,7 @@ import { continuityFontVars } from "./continuityFonts";
 /* ============================================================
    CONTINUITY ATLAS
    A visual story-memory system for AI-assisted novelists.
-   Sample project: "Liminal 6:17" — multi-POV literary speculative novel.
+   Sample project: "Liminal 18:17" — multi-POV literary speculative novel.
    Single-file prototype. Local data. Mocked AI generation.
    ============================================================ */
 
@@ -79,7 +79,7 @@ interface VoiceMetric {
 
 /* ---------- manuscript data (extracted from the real ms) ---------- */
 const PROJECT = {
-  title: "Liminal 6:17",
+  title: "Liminal 18:17",
   structure: "Multi-POV literary speculative novel",
   povOrder: ["Jack", "Oren", "Damon"],
   motifs: ["6:17", "crows", "static hum", "mirrored water", "leash slack"],
@@ -412,7 +412,7 @@ export default function ContinuityAtlas() {
         </AnimatePresence>
       </main>
       <footer style={{ borderTop: "1px solid rgba(245,240,232,.08)", padding: "22px 28px", textAlign: "center", font: `400 11px/1.6 ${mono}`, color: "rgba(154,148,140,.6)", letterSpacing: ".06em" }}>
-        CONTINUITY ATLAS — speculative prototype · sample manuscript "Liminal 6:17" · AI generation mocked
+        CONTINUITY ATLAS — speculative prototype · sample manuscript "Liminal 18:17" · AI generation mocked
       </footer>
     </div>
   );
@@ -470,7 +470,7 @@ function Landing({ go }: { go: (s: string) => void }) {
       </p>
 
       <div style={{ display: "flex", gap: 12, marginTop: 36, flexWrap: "wrap" as const }}>
-        <button onClick={() => go("memory")} style={btn(true)}>Open sample: Liminal 6:17 →</button>
+        <button onClick={() => go("memory")} style={btn(true)}>Open sample: Liminal 18:17 →</button>
         <button onClick={() => go("import")} style={btn(false)}>Import a manuscript</button>
       </div>
 
@@ -509,7 +509,7 @@ function ImportScreen({ go }: { go: (s: string) => void }) {
       <ScreenHead kicker="Step 01" title="Bring in the mess."
         sub="Paste a chapter, upload a sample, or start from a rough outline. The Atlas extracts characters, motifs, open questions, and scene states without pretending your book is cleaner than it is." />
       <div style={{ display: "grid", gap: 14, marginTop: 30 }}>
-        <Field label="Manuscript title" value="Liminal 6:17" />
+        <Field label="Manuscript title" value="Liminal 18:17" />
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
           <Field label="POV structure" value="Multi-POV (Jack · Oren · Damon)" />
           <Field label="Form" value="Standalone novel" />

@@ -14,7 +14,7 @@ export const RELATED_HREFS: Record<string, string> = {
   "Summer of the Glass Bees": "/books/summer-of-the-glass-bees",
   "The Quiet Metric": "/books/quiet-metric",
   // Books — forthcoming
-  "Liminal 6:17": "/books/liminal-617",
+  "Liminal 18:17": "/books/liminal-617",
   "Babel Threshold": "/books/babel-threshold",
   "Guestbook of the North Wind": "/books/guestbook-of-the-north-wind",
 };

@@ -244,13 +244,13 @@ export const articles: Article[] = [
         type: "embed",
         component: "continuity-graph",
         caption:
-          "Interactive — hover a node for its knowledge status; toggle the author-only layer. Data anonymized from Liminal 6:17.",
+          "Interactive — hover a node for its knowledge status; toggle the author-only layer. Data anonymized from Liminal 18:17.",
       },
 
-      { type: "heading", level: 2, text: "A worked example from Liminal 6:17" },
+      { type: "heading", level: 2, text: "A worked example from Liminal 18:17" },
       {
         type: "paragraph",
-        text: "The prototype is built on an actual manuscript — _Liminal 6:17_, a multi-POV literary-horror novel — rather than an invented demo. One thread makes the model concrete. A motif, the time **6:17**, recurs from chapter one; the reader clocks it long before it means anything. In chapter four there is an event on a staircase whose cause is withheld. A character states, in chapter two, that “Oren left first.” Much later that claim is contradicted — but the contradiction is not _resolved_ on the page. The author is holding it open.",
+        text: "The prototype is built on an actual manuscript — _Liminal 18:17_, a multi-POV literary-horror novel — rather than an invented demo. One thread makes the model concrete. A motif, the time **6:17**, recurs from chapter one; the reader clocks it long before it means anything. In chapter four there is an event on a staircase whose cause is withheld. A character states, in chapter two, that “Oren left first.” Much later that claim is contradicted — but the contradiction is not _resolved_ on the page. The author is holding it open.",
       },
       {
         type: "paragraph",
@@ -274,7 +274,7 @@ export const articles: Article[] = [
       },
       {
         type: "paragraph",
-        text: "The working prototype — Story Memory, Character Drift, the Voice Fingerprint, and the full rewrite flow with a Context Receipt — runs on the real _Liminal 6:17_ data. You can open it here: [Continuity Atlas](/projects/continuity-atlas).",
+        text: "The working prototype — Story Memory, Character Drift, the Voice Fingerprint, and the full rewrite flow with a Context Receipt — runs on the real _Liminal 18:17_ data. You can open it here: [Continuity Atlas](/projects/continuity-atlas).",
       },
     ],
   },

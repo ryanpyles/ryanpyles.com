@@ -36,7 +36,7 @@ const FLAGSHIPS: Flagship[] = [
     motif: "atlas",
     annotation: {
       label: "what's mocked",
-      note: "AI generation is mocked in the prototype — the design thinking is the subject. The data is real, extracted from the Liminal 6:17 manuscript.",
+      note: "AI generation is mocked in the prototype — the design thinking is the subject. The data is real, extracted from the Liminal 18:17 manuscript.",
     },
   },
   {

@@ -32,7 +32,7 @@ const books = [
 ];
 
 const forthcoming = [
-  { title: "Liminal 6:17", slug: "liminal-617" },
+  { title: "Liminal 18:17", slug: "liminal-617" },
   { title: "Babel Threshold: A Palimpsest of Tongues", slug: "babel-threshold" },
   { title: "Guestbook of the North Wind", slug: "guestbook-of-the-north-wind" },
 ];

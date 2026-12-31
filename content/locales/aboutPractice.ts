@@ -95,11 +95,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "A short silent loop: Ryan Pyles stands on a lit disc in a dark studio under a single overhead beam, as scanning rings rotate slowly around him. A lockup to the left reads: Ryan Pyles, Multidisciplinary Human System, built across disciplines.",
       studioAlt:
         "Ryan J. Pyles seated at a drafting table spread with floor plans, in a concrete-and-timber studio lined with books.",
-      studioCaption: "Chicago studio — drafting table, reference library, work in plan.",
+      studioCaption: "Chicago studio — drafting table, reference library, work in plan. AI-generated portrait.",
       figureAlt:
         "A vinyl figure of Ryan Pyles on a desk, standing in front of a monitor showing the same character as an untextured 3D model, with anatomy reference sheets pinned to the wall behind.",
       figureCaption:
-        "Figure study — reference sheets, mesh, packaged object. The same pipeline, run end to end.",
+        "Figure study — reference sheets, mesh, packaged object. The same pipeline, run end to end. AI-generated image.",
       orreryAlt:
         "A small brass orrery-like sculpture of stacked gears and orbiting spheres, standing on a sheet of paper, signed Ryan Pyles · FORMÆTRIX.",
       orreryCaption:
@@ -171,11 +171,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "Un bucle breve y silencioso: Ryan Pyles de pie sobre un disco iluminado, en un estudio a oscuras, bajo un único foco. Unos anillos de escaneo giran despacio a su alrededor. A la izquierda, un bloque tipográfico: Ryan Pyles, Sistema humano multidisciplinar, construido entre disciplinas.",
       studioAlt:
         "Ryan J. Pyles sentado a una mesa de dibujo cubierta de planos, en un estudio de hormigón y madera rodeado de libros.",
-      studioCaption: "Estudio en Chicago — mesa de dibujo, biblioteca de consulta, trabajo en plano.",
+      studioCaption: "Estudio en Chicago — mesa de dibujo, biblioteca de consulta, trabajo en plano. Retrato generado con IA.",
       figureAlt:
         "Una figura de vinilo de Ryan Pyles sobre un escritorio, frente a un monitor que muestra el mismo personaje como modelo 3D sin textura, con láminas de referencia anatómica clavadas en la pared.",
       figureCaption:
-        "Estudio de figura — láminas de referencia, malla, objeto empaquetado. El mismo proceso, de extremo a extremo.",
+        "Estudio de figura — láminas de referencia, malla, objeto empaquetado. El mismo proceso, de extremo a extremo. Imagen generada con IA.",
       orreryAlt:
         "Una pequeña escultura de latón, a modo de planetario, con engranajes apilados y esferas en órbita, sobre una hoja de papel, firmada Ryan Pyles · FORMÆTRIX.",
       orreryCaption:
@@ -247,11 +247,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "Une boucle courte et silencieuse : Ryan Pyles debout sur un disque éclairé, dans un studio sombre, sous un unique faisceau. Des anneaux de balayage tournent lentement autour de lui. À gauche, un bloc typographique : Ryan Pyles, Système humain multidisciplinaire, construit entre les disciplines.",
       studioAlt:
         "Ryan J. Pyles assis à une table à dessin couverte de plans, dans un studio de béton et de bois, bordé de livres.",
-      studioCaption: "Studio de Chicago — table à dessin, bibliothèque de référence, travail en plan.",
+      studioCaption: "Studio de Chicago — table à dessin, bibliothèque de référence, travail en plan. Portrait généré par IA.",
       figureAlt:
         "Une figurine en vinyle de Ryan Pyles sur un bureau, devant un écran qui montre le même personnage en modèle 3D non texturé, avec des planches d'anatomie punaisées au mur.",
       figureCaption:
-        "Étude de figure — planches de référence, maillage, objet conditionné. Le même pipeline, d'un bout à l'autre.",
+        "Étude de figure — planches de référence, maillage, objet conditionné. Le même pipeline, d'un bout à l'autre. Image générée par IA.",
       orreryAlt:
         "Une petite sculpture de laiton, façon planétaire, d'engrenages empilés et de sphères en orbite, posée sur une feuille, signée Ryan Pyles · FORMÆTRIX.",
       orreryCaption:
@@ -323,11 +323,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "Um loop curto e silencioso: Ryan Pyles em pé sobre um disco iluminado, num estúdio escuro, sob um único feixe. Anéis de varredura giram devagar ao redor dele. À esquerda, um bloco tipográfico: Ryan Pyles, Sistema humano multidisciplinar, construído entre disciplinas.",
       studioAlt:
         "Ryan J. Pyles sentado a uma mesa de desenho coberta de plantas, num estúdio de concreto e madeira, forrado de livros.",
-      studioCaption: "Estúdio em Chicago — mesa de desenho, biblioteca de referência, trabalho em planta.",
+      studioCaption: "Estúdio em Chicago — mesa de desenho, biblioteca de referência, trabalho em planta. Retrato gerado por IA.",
       figureAlt:
         "Uma figure de vinil de Ryan Pyles sobre uma mesa, diante de um monitor que mostra o mesmo personagem como modelo 3D sem textura, com pranchas de anatomia presas na parede.",
       figureCaption:
-        "Estudo de figure — pranchas de referência, malha, objeto embalado. O mesmo pipeline, de ponta a ponta.",
+        "Estudo de figure — pranchas de referência, malha, objeto embalado. O mesmo pipeline, de ponta a ponta. Imagem gerada por IA.",
       orreryAlt:
         "Uma pequena escultura de latão, à maneira de um planetário, com engrenagens empilhadas e esferas em órbita, sobre uma folha, assinada Ryan Pyles · FORMÆTRIX.",
       orreryCaption:
@@ -399,11 +399,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "Eine kurze stumme Schleife: Ryan Pyles steht auf einer beleuchteten Scheibe in einem dunklen Studio, unter einem einzigen Strahl. Abtastende Ringe drehen sich langsam um ihn. Links ein Schriftblock: Ryan Pyles, Multidisziplinäres menschliches System, über die Disziplinen hinweg gebaut.",
       studioAlt:
         "Ryan J. Pyles an einem Zeichentisch mit ausgebreiteten Plänen, in einem Studio aus Beton und Holz, gesäumt von Büchern.",
-      studioCaption: "Studio in Chicago — Zeichentisch, Referenzbibliothek, Arbeit im Plan.",
+      studioCaption: "Studio in Chicago — Zeichentisch, Referenzbibliothek, Arbeit im Plan. KI-generiertes Porträt.",
       figureAlt:
         "Eine Vinylfigur von Ryan Pyles auf einem Schreibtisch, vor einem Monitor, der dieselbe Figur als untexturiertes 3D-Modell zeigt, mit Anatomieblättern an der Wand dahinter.",
       figureCaption:
-        "Figurenstudie — Referenzblätter, Mesh, verpacktes Objekt. Dieselbe Pipeline, von Anfang bis Ende.",
+        "Figurenstudie — Referenzblätter, Mesh, verpacktes Objekt. Dieselbe Pipeline, von Anfang bis Ende. KI-generiertes Bild.",
       orreryAlt:
         "Eine kleine Messingskulptur nach Art eines Planetariums, gestapelte Zahnräder und kreisende Kugeln, auf einem Blatt, signiert Ryan Pyles · FORMÆTRIX.",
       orreryCaption:
@@ -475,11 +475,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "Un loop breve e muto: Ryan Pyles in piedi su un disco illuminato, in uno studio buio, sotto un unico fascio. Anelli di scansione ruotano lentamente intorno a lui. A sinistra, un blocco tipografico: Ryan Pyles, Sistema umano multidisciplinare, costruito tra le discipline.",
       studioAlt:
         "Ryan J. Pyles seduto a un tavolo da disegno coperto di piante, in uno studio di cemento e legno, foderato di libri.",
-      studioCaption: "Studio a Chicago — tavolo da disegno, biblioteca di consultazione, lavoro in pianta.",
+      studioCaption: "Studio a Chicago — tavolo da disegno, biblioteca di consultazione, lavoro in pianta. Ritratto generato con IA.",
       figureAlt:
         "Una figure in vinile di Ryan Pyles su una scrivania, davanti a un monitor che mostra lo stesso personaggio come modello 3D senza texture, con tavole anatomiche fissate al muro.",
       figureCaption:
-        "Studio di figura — tavole di riferimento, mesh, oggetto confezionato. La stessa pipeline, da un capo all'altro.",
+        "Studio di figura — tavole di riferimento, mesh, oggetto confezionato. La stessa pipeline, da un capo all'altro. Immagine generata con IA.",
       orreryAlt:
         "Una piccola scultura in ottone, a mo' di planetario, con ingranaggi impilati e sfere in orbita, su un foglio, firmata Ryan Pyles · FORMÆTRIX.",
       orreryCaption:
@@ -551,10 +551,10 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "短い無音のループ。暗いスタジオで、頭上の一本の光の下、照らされた円盤の上に Ryan Pyles が立っている。走査の環がゆっくりと周囲を回る。左にはロゴタイプ。Ryan Pyles、多分野の人的システム、領域を横断して組まれた。",
       studioAlt:
         "製図台に図面を広げ、本に囲まれたコンクリートと木材のスタジオで座る Ryan J. Pyles。",
-      studioCaption: "シカゴのスタジオ——製図台、参照書架、図面上の仕事。",
+      studioCaption: "シカゴのスタジオ——製図台、参照書架、図面上の仕事。AI生成の肖像。",
       figureAlt:
         "机の上の Ryan Pyles のビニールフィギュア。手前のモニタには同じ人物のテクスチャなし3Dモデル。背後の壁には解剖の参照シート。",
-      figureCaption: "フィギュアスタディ——参照シート、メッシュ、梱包された物体。同じパイプラインを端から端まで。",
+      figureCaption: "フィギュアスタディ——参照シート、メッシュ、梱包された物体。同じパイプラインを端から端まで。AI生成画像。",
       orreryAlt:
         "積み重なった歯車と周回する球からなる、小さな真鍮の惑星儀のような彫刻。紙の上に立ち、Ryan Pyles · FORMÆTRIX と署名されている。",
       orreryCaption: "FORMÆTRIX——機構としてのスタジオ。複数の分野が一本の軸で回る。",
@@ -625,10 +625,10 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "一段短而靜音的循環：Ryan Pyles 站在暗室裡一束頂光下的亮盤上，掃描環緩緩繞著他轉。左側是一組字標：Ryan Pyles，跨領域的人的系統，在學科之間建成。",
       studioAlt:
         "Ryan J. Pyles 坐在鋪滿平面圖的製圖桌前，工作室是混凝土與木材，四周是書。",
-      studioCaption: "芝加哥工作室——製圖桌、參考書架、圖上的工作。",
+      studioCaption: "芝加哥工作室——製圖桌、參考書架、圖上的工作。AI 生成肖像。",
       figureAlt:
         "桌上的 Ryan Pyles 乙烯基人偶，面前的螢幕顯示同一個角色的無貼圖 3D 模型，背後牆上釘著解剖參考稿。",
-      figureCaption: "人偶研究——參考稿、網格、包裝好的物件。同一條管線，從頭到尾。",
+      figureCaption: "人偶研究——參考稿、網格、包裝好的物件。同一條管線，從頭到尾。AI 生成圖像。",
       orreryAlt:
         "一座小型黃銅雕塑，像一具行星儀：層疊的齒輪與繞行的球，立在一張紙上，署名 Ryan Pyles · FORMÆTRIX。",
       orreryCaption: "FORMÆTRIX——作為機構的工作室：多個學科繞同一根軸轉動。",
@@ -699,10 +699,10 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "לולאה קצרה ושקטה: Ryan Pyles עומד על דיסקה מוארת בסטודיו חשוך, תחת אלומה אחת. טבעות סריקה סובבות לאט סביבו. משמאל, בלוק אותיות: Ryan Pyles, מערכת אנושית רב־תחומית, בנויה לרוחב התחומים.",
       studioAlt:
         "Ryan J. Pyles יושב לשולחן שרטוט מכוסה בתוכניות, בסטודיו של בטון ועץ המוקף ספרים.",
-      studioCaption: "הסטודיו בשיקגו — שולחן שרטוט, ספריית עזר, עבודה בתוכנית.",
+      studioCaption: "הסטודיו בשיקגו — שולחן שרטוט, ספריית עזר, עבודה בתוכנית. דיוקן שנוצר בבינה מלאכותית.",
       figureAlt:
         "דמות ויניל של Ryan Pyles על שולחן, מול מסך שמציג את אותה דמות כמודל תלת־ממדי בלי טקסטורה, וגיליונות אנטומיה נעוצים בקיר מאחור.",
-      figureCaption: "מחקר דמות — גיליונות עזר, רשת, אובייקט ארוז. אותו צינור, מקצה לקצה.",
+      figureCaption: "מחקר דמות — גיליונות עזר, רשת, אובייקט ארוז. אותו צינור, מקצה לקצה. תמונה שנוצרה בבינה מלאכותית.",
       orreryAlt:
         "פסל פליז קטן, כמין פלנטריום, גלגלי שיניים מוערמים וכדורים במסלול, על גיליון נייר, חתום Ryan Pyles · FORMÆTRIX.",
       orreryCaption: "FORMÆTRIX — הסטודיו כמנגנון: כמה תחומים על ציר אחד.",
@@ -773,11 +773,11 @@ export const aboutPractice: Record<Locale, AboutPracticeCopy> = {
         "Ei kort og stille sløyfe: Ryan Pyles står på ein opplyst skive i eit mørkt studio, under éin stråle. Skanneringar ringar seg sakte rundt han. Til venstre, ein skriftblokk: Ryan Pyles, tverrfagleg menneskeleg system, bygt på tvers av faga.",
       studioAlt:
         "Ryan J. Pyles sit ved eit teiknebord dekt av planar, i eit studio av betong og tre, kanta av bøker.",
-      studioCaption: "Studio i Chicago — teiknebord, referansebibliotek, arbeid i plan.",
+      studioCaption: "Studio i Chicago — teiknebord, referansebibliotek, arbeid i plan. KI-generert portrett.",
       figureAlt:
         "Ein vinylfigur av Ryan Pyles på eit bord, framfor ein skjerm som viser same figuren som ein 3D-modell utan tekstur, med anatomiark festa på veggen bak.",
       figureCaption:
-        "Figurstudie — referanseark, mesh, pakka objekt. Same røyrleidning, frå ende til annan.",
+        "Figurstudie — referanseark, mesh, pakka objekt. Same røyrleidning, frå ende til annan. KI-generert bilete.",
       orreryAlt:
         "Ein liten messingsskulptur, som eit planetarium, med stabla tannhjul og kuler i bane, på eit ark, signert Ryan Pyles · FORMÆTRIX.",
       orreryCaption:

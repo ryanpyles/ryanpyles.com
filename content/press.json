@@ -2,15 +2,24 @@
   "contact": "me@ryanpyles.com",
   "shortBio": "Ryan J. Pyles is a U.S. Navy veteran, software engineer, linguist and author based in Chicago. He writes experimental fiction as Elian Voigt, published through FORMÆTRIX, the studio and imprint he runs.",
   "longBio": [
-    "Ryan J. Pyles is a U.S. Navy veteran who served as a Hospital Corpsman. He now works as a software engineer and designer in Chicago, and runs FORMÆTRIX, a studio for software, design and publishing.",
+    "Ryan J. Pyles is a U.S. Navy veteran who served as a Hospital Corpsman. He entered the Navy in March 2008 and served in Okinawa (2008–2010) and at Camp Pendleton (2010–2011). Leaving the military was his first major restart. He later learned to code in Miami and continued his training in Atlanta. He now works as a software engineer and designer in Chicago, and runs FORMÆTRIX, a studio for software, design and publishing.",
     "He writes experimental and speculative fiction under the name Elian Voigt. Each book takes a formal structure, such as a legal brief, a grammar of declensions or an archive of measurement, and works inside it.",
     "He studies twelve languages and is interested in how grammar shapes thought, both in natural language and in code."
   ],
   "campaignBio": "Navy veteran, software engineer, entrepreneur and independent author Ryan Pyles is participating in the Unstoppable Project, supporting organizations working to end AIDS.",
   "names": [
-    { "name": "Ryan J. Pyles", "role": "The person: engineer, designer, author." },
-    { "name": "FORMÆTRIX", "role": "His studio, and the imprint that publishes the fiction." },
-    { "name": "Elian Voigt", "role": "The pen name he writes fiction under." }
+    {
+      "name": "Ryan J. Pyles",
+      "role": "The person: engineer, designer, author."
+    },
+    {
+      "name": "FORMÆTRIX",
+      "role": "His studio, and the imprint that publishes the fiction."
+    },
+    {
+      "name": "Elian Voigt",
+      "role": "The pen name he writes fiction under."
+    }
   ],
   "topics": [
     "Starting a new career after military service",
@@ -20,11 +29,46 @@
     "Using AI in creative work while keeping authorship"
   ],
   "books": [
-    { "slug": "feast-of-the-broadcast-saints", "title": "Feast of the Broadcast Saints", "isbn": "979-8-251792-36-2", "cover": "feast-of-the-broadcast-saints.jpg", "url": "https://www.amazon.com/dp/B0H2CY1PX3" },
-    { "slug": "what-survives-is-proof", "title": "What Survives Is Proof", "cover": "what-survives-is-proof.jpg", "url": "https://www.amazon.com/dp/B0GW3R9CVN" },
-    { "slug": "declensions-of-dark-water", "title": "Declensions of Dark Water", "isbn": "979-8-245377-35-3", "cover": "declensions-of-dark-water.jpg", "url": "https://www.amazon.com/dp/B0GJNTWS36" },
-    { "slug": "terms-of-unbeing", "title": "Terms of Unbeing", "cover": "terms-of-unbeing-paperback.jpg", "url": "https://www.amazon.com/dp/B0H1ZRLRTP" },
-    { "slug": "summer-of-the-glass-bees", "title": "Summer of the Glass Bees", "isbn": "979-8-248168-24-8", "cover": "summer-of-the-glass-bees.jpg", "url": "https://www.amazon.com/dp/B0GT13BH2F" },
-    { "slug": "the-quiet-metric", "title": "The Quiet Metric", "isbn": "979-8-197296-16-0", "cover": "quiet-metric-edition.jpg", "url": "https://www.amazon.com/dp/B0H26WHKCJ" }
-  ]
+    {
+      "slug": "feast-of-the-broadcast-saints",
+      "title": "Feast of the Broadcast Saints",
+      "isbn": "979-8-251792-36-2",
+      "cover": "feast-of-the-broadcast-saints.jpg",
+      "url": "https://www.amazon.com/dp/B0H2CY1PX3"
+    },
+    {
+      "slug": "what-survives-is-proof",
+      "title": "What Survives Is Proof",
+      "cover": "what-survives-is-proof.jpg",
+      "url": "https://www.amazon.com/dp/B0GW3R9CVN"
+    },
+    {
+      "slug": "declensions-of-dark-water",
+      "title": "Declensions of Dark Water",
+      "isbn": "979-8-245377-35-3",
+      "cover": "declensions-of-dark-water.jpg",
+      "url": "https://www.amazon.com/dp/B0GJNTWS36"
+    },
+    {
+      "slug": "terms-of-unbeing",
+      "title": "Terms of Unbeing",
+      "cover": "terms-of-unbeing-paperback.jpg",
+      "url": "https://www.amazon.com/dp/B0H1ZRLRTP"
+    },
+    {
+      "slug": "summer-of-the-glass-bees",
+      "title": "Summer of the Glass Bees",
+      "isbn": "979-8-248168-24-8",
+      "cover": "summer-of-the-glass-bees.jpg",
+      "url": "https://www.amazon.com/dp/B0GT13BH2F"
+    },
+    {
+      "slug": "the-quiet-metric",
+      "title": "The Quiet Metric",
+      "isbn": "979-8-197296-16-0",
+      "cover": "quiet-metric-edition.jpg",
+      "url": "https://www.amazon.com/dp/B0H26WHKCJ"
+    }
+  ],
+  "authorPage": "https://www.amazon.com/author/elian-voigt"
 }

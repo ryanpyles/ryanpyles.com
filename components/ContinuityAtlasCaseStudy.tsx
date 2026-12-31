@@ -247,7 +247,7 @@ export default function ContinuityAtlasCaseStudy({
             <p className={styles.sectionLabel}>Interactive prototype</p>
             <p className={styles.demoNote}>
               A working prototype built on real manuscript data from{" "}
-              <em>Liminal 6:17</em> — inspect Story Memory, Character Drift, the
+              <em>Liminal 18:17</em> — inspect Story Memory, Character Drift, the
               Voice Fingerprint, and the Rewrite flow.
             </p>
             {demo}

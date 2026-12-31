@@ -11,6 +11,7 @@ import {
   localizedSections,
   subpageLanguageAlternates,
 } from "@/lib/i18n";
+import { campaignLive } from "@/content/campaign";
 
 const BASE = "https://ryanpyles.com";
 
@@ -96,6 +97,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "yearly",
     priority: 0.5,
   }));
+
+  if (campaignLive) {
+    staticRoutes.push({ url: `${BASE}/unstoppable`, lastModified: now, changeFrequency: "weekly", priority: 0.9 });
+  }
 
   return [
     ...staticRoutes,

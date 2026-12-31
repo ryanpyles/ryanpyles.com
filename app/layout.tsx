@@ -3,6 +3,7 @@ import { fontVariables } from "@/lib/fonts";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Metadata } from "next";
+import ClickTracking from "@/components/ClickTracking";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
@@ -31,6 +32,7 @@ export default function RootLayout({
         {children}
         {/* Cookieless, no consent banner required. Both are no-ops off Vercel. */}
         <Analytics />
+        <ClickTracking />
         <SpeedInsights />
       </body>
     </html>

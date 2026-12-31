@@ -9,7 +9,8 @@ type Phase = "visible" | "exiting" | "gone";
 /**
  * Intro splash — a line-drawing portrait that inks itself in as the welcome,
  * then the overlay turns away like the first page of a book to reveal the site.
- * Shown once per session (keyed on sessionStorage). Exit is driven by the
+ * Shown on a first visit only (keyed on localStorage), skippable, and never
+ * shown to visitors who prefer reduced motion. Exit is driven by the
  * drawing finishing, with a hard cap so it can never hang.
  */
 export default function SplashScreen() {
@@ -20,9 +21,13 @@ export default function SplashScreen() {
   // Already opened this session → never show.
   useEffect(() => {
     try {
-      if (sessionStorage.getItem("archive-opened")) setSkip(true);
+      if (
+        localStorage.getItem("archive-opened") ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      )
+        setSkip(true);
     } catch {
-      /* sessionStorage blocked — show the intro */
+      /* localStorage blocked — show the intro */
     }
   }, []);
 
@@ -32,7 +37,7 @@ export default function SplashScreen() {
   const finish = () => {
     setPhase("gone");
     try {
-      sessionStorage.setItem("archive-opened", "1");
+      localStorage.setItem("archive-opened", "1");
     } catch {
       /* ignore */
     }
@@ -47,9 +52,25 @@ export default function SplashScreen() {
 
   useEffect(() => () => clearTimeout(holdRef.current), []);
 
+  // Escape skips the intro, same as the button.
+  useEffect(() => {
+    if (skip || phase !== "visible") return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && finish();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [skip, phase]);
+
   if (skip || phase === "gone") return null;
 
   return (
+    <>
+    {/* Without JavaScript nothing can dismiss the overlay, so hide it. */}
+    <noscript>
+      <style>{`.${styles.overlay},.${styles.skip}{display:none!important}`}</style>
+    </noscript>
+    <button type="button" className={styles.skip} onClick={finish}>
+      Skip intro
+    </button>
     <div
       className={styles.overlay}
       data-phase={phase}
@@ -89,5 +110,6 @@ export default function SplashScreen() {
         <span className={styles.rule} />
       </div>
     </div>
+    </>
   );
 }

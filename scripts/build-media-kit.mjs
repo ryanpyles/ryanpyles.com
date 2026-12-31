@@ -21,7 +21,8 @@ h2{font:700 9pt monospace;letter-spacing:.14em;text-transform:uppercase;margin:2
 <h2>One person, three names</h2>${list(press.names.map((n) => `<b>${n.name}</b>: ${esc(n.role)}`))}
 <h2>Interview topics</h2>${list(press.topics.map(esc))}
 <h2>Books (as Elian Voigt, FORMÆTRIX)</h2>${list(press.books.map((b) => `<i>${esc(b.title)}</i>${b.isbn ? ` · ISBN ${b.isbn}` : ""} · <a href="${b.url}">${b.url}</a>`))}
-<h2>Links</h2>${list(["https://ryanpyles.com/press", "https://www.elianvoigt.com", "https://www.formaetrix.com", press.authorPage])}`;
+<h2>Links</h2>${list(["https://ryanpyles.com/press", "https://www.elianvoigt.com", "https://www.formaetrix.com", press.authorPage])}
+<h2>Photos (in the ZIP, retouched)</h2><p>Credit: Courtesy of Ryan J. Pyles / FORMÆTRIX.</p>`;
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
@@ -39,6 +40,8 @@ await browser.close();
 
 const tmp = mkdtempSync(path.join(tmpdir(), "kit-"));
 cpSync(pdf, path.join(tmp, "ryan-pyles-media-kit.pdf"));
+for (const n of ["headshot", "black-and-white", "casual"])
+  cpSync(`public/images/portraits/ryan-pyles-${n}.jpg`, path.join(tmp, `ryan-pyles-${n}.jpg`));
 cpSync("public/brand/rp-monogram.webp", path.join(tmp, "rp-monogram.webp"));
 mkdirSync(path.join(tmp, "covers"));
 for (const b of press.books) cpSync(`public/images/books/${b.cover}`, path.join(tmp, "covers", `${b.slug}.jpg`));

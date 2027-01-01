@@ -262,7 +262,7 @@ export default function HomePage() {
           <li>
             <a href="https://www.elianvoigt.com" target="_blank" rel="noopener noreferrer">
               <span className={styles.waysInName}>Elian Voigt</span>
-              <span className={styles.waysInDesc}>six novels</span>
+              <span className={styles.waysInDesc}>six books</span>
             </a>
           </li>
           <li>

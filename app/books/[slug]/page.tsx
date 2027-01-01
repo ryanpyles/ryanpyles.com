@@ -94,7 +94,9 @@ export default function BookPage({ params }: Params) {
                 by <span>{book.author}</span>
               </p>
               {book.status === "forthcoming" ? (
-                <p className={styles.date}>Forthcoming</p>
+                <p className={styles.date}>
+                  Forthcoming{book.advanceCopies ? " · Advance reader copies available" : ""}
+                </p>
               ) : book.publishDate ? (
                 <p className={styles.date}>
                   <time dateTime={book.publishDate}>
@@ -111,7 +113,14 @@ export default function BookPage({ params }: Params) {
             </div>
 
             <div className={styles.actions}>
-              {book.status === "forthcoming" ? (
+              {book.advanceCopies ? (
+                <a
+                  href={`mailto:me@ryanpyles.com?subject=${encodeURIComponent(`Advance copy request: ${book.title}`)}`}
+                  className={styles.ctaPrimary}
+                >
+                  Request an advance copy →
+                </a>
+              ) : book.status === "forthcoming" ? (
                 <p className={styles.forthcomingNote}>
                   In development — not yet available
                 </p>

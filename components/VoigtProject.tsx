@@ -331,7 +331,7 @@ export default function VoigtProject() {
               <p className={`${styles.identityVerb} ${styles.identityVerbSerif}`}>
                 tests<br />them.
               </p>
-              <p className={styles.identityNote}>Literary Fiction · Six Novels</p>
+              <p className={styles.identityNote}>Literary Fiction · Six Books</p>
             </div>
 
             {/* Marginalia fragments — reveal through the dimension phase */}

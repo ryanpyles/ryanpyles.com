@@ -38,7 +38,7 @@ const forthcoming = [
 ];
 
 const intro =
-  "Six published novels under the Elian Voigt name, three more forthcoming — a shared formal universe held together not by plot but by recurring tensions. Systems that become belief. Languages that reshape their speakers. Grief treated as investigation.";
+  "Six published books under the Elian Voigt name, three more forthcoming — a shared formal universe held together not by plot but by recurring tensions. Systems that become belief. Languages that reshape their speakers. Grief treated as investigation.";
 
 function Spine({ vol, title }: { vol: string; title: string }) {
   return (
@@ -137,7 +137,7 @@ export default function BooksScene() {
                 className={styles.intro}
                 style={{ opacity: introOpacity, pointerEvents: introOpacity > 0.5 ? "auto" : "none" }}
               >
-                <h2 className={styles.introHeading}>Six novels, one formal universe.</h2>
+                <h2 className={styles.introHeading}>Six books, one formal universe.</h2>
                 <p className={styles.introSub}>{intro}</p>
               </div>
 

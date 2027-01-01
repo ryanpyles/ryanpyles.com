@@ -23,7 +23,7 @@ const doors = [
     index: "02",
     verb: "Write",
     name: "Elian Voigt",
-    desc: "Six published novels in a shared formal universe, three more forthcoming. Fiction that proposes a structure, then inhabits it.",
+    desc: "Six published books in a shared formal universe, three more forthcoming. Fiction that proposes a structure, then inhabits it.",
     cta: "Read the fiction",
     ariaLabel: "Visit ElianVoigt.com — the fiction site",
     href: "https://www.elianvoigt.com",

@@ -72,7 +72,7 @@ export const exploreMap: ExploreSection[] = [
     title: "Fiction & Notes",
     tagline: "Experimental fiction as Elian Voigt, and field writing on language and craft.",
     items: [
-      { title: "Fiction — Elian Voigt", blurb: "Six novels, at elianvoigt.com.", href: "https://www.elianvoigt.com", external: true },
+      { title: "Fiction — Elian Voigt", blurb: "Six books, at elianvoigt.com.", href: "https://www.elianvoigt.com", external: true },
       { title: "Books", blurb: "The catalogue on this site.", href: "/books" },
       { title: "Notes", blurb: "Field notes and the scholar’s notebook.", href: "/notes" },
     ],

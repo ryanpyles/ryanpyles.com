@@ -20,6 +20,7 @@ Multi-POV experimental literary fiction. Forthcoming from FORMÆTRIX.`,
     "FORMÆTRIX forthcoming",
   ],
   status: "forthcoming",
+  advanceCopies: true,
   coverImage: "/images/books/liminal-617.jpg",
   theme: "ryan",
 };

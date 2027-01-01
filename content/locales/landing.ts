@@ -5,7 +5,7 @@ import type { Locale } from "@/lib/i18n";
  * translation of the English page: its own voice, descriptor, emphasis, and a
  * locale-specific signature device. The English canon (novels, notes, systems,
  * bio) is shared and linked into via `nav`/CTAs. Copy is original and kept
- * factually accurate (Elian Voigt, FORMÆTRIX, Chicago, six novels, twelve
+ * factually accurate (Elian Voigt, FORMÆTRIX, Chicago, six books, twelve
  * languages).
  *
  * NOTE: the non-English copy should get a native-speaker proofing pass before
@@ -93,7 +93,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Narrative systems", label: "for authors & publishers" },
-      { value: "Six published novels", label: "as Elian Voigt" },
+      { value: "Six published books", label: "as Elian Voigt" },
       { value: "Twelve languages", label: "in active study" },
     ],
     formaetrix: {
@@ -138,7 +138,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Sistemas narrativos", label: "para autores y editoriales" },
-      { value: "Seis novelas publicadas", label: "como Elian Voigt" },
+      { value: "Seis libros publicados", label: "como Elian Voigt" },
       { value: "Doce idiomas", label: "en estudio activo" },
     ],
     formaetrix: {
@@ -183,7 +183,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Systèmes narratifs", label: "pour auteurs et éditeurs" },
-      { value: "Six romans publiés", label: "sous le nom d'Elian Voigt" },
+      { value: "Six livres publiés", label: "sous le nom d'Elian Voigt" },
       { value: "Douze langues", label: "en étude active" },
     ],
     formaetrix: {
@@ -228,7 +228,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Narrative Systeme", label: "für Autoren und Verlage" },
-      { value: "Sechs Romane", label: "als Elian Voigt" },
+      { value: "Sechs Bücher", label: "als Elian Voigt" },
       { value: "Zwölf Sprachen", label: "im aktiven Studium" },
     ],
     formaetrix: {
@@ -274,7 +274,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "物語システム", label: "作家と出版社のために" },
-      { value: "六つの長編", label: "Elian Voigt として" },
+      { value: "六冊の本", label: "Elian Voigt として" },
       { value: "十二の言語", label: "を継続して研究" },
     ],
     formaetrix: {
@@ -320,7 +320,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Sistemi narrativi", label: "per autori ed editori" },
-      { value: "Sei romanzi pubblicati", label: "come Elian Voigt" },
+      { value: "Sei libri pubblicati", label: "come Elian Voigt" },
       { value: "Dodici lingue", label: "in studio attivo" },
     ],
     formaetrix: {
@@ -365,7 +365,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Sistemas narrativos", label: "para autores e editoras" },
-      { value: "Seis romances publicados", label: "como Elian Voigt" },
+      { value: "Seis livros publicados", label: "como Elian Voigt" },
       { value: "Doze idiomas", label: "em estudo ativo" },
     ],
     formaetrix: {
@@ -410,7 +410,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "敘事系統", label: "為作家與出版社" },
-      { value: "六部長篇小說", label: "以 Elian Voigt 之名" },
+      { value: "六本著作", label: "以 Elian Voigt 之名" },
       { value: "十二種語言", label: "持續研究中" },
     ],
     formaetrix: {
@@ -456,7 +456,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "מערכות נרטיביות", label: "לסופרים ולמו״לים" },
-      { value: "שישה רומנים", label: "בשם Elian Voigt" },
+      { value: "שישה ספרים", label: "בשם Elian Voigt" },
       { value: "שתים־עשרה שפות", label: "בלימוד פעיל" },
     ],
     formaetrix: {
@@ -501,7 +501,7 @@ export const landingContent: Record<Locale, LandingContent> = {
     ],
     highlights: [
       { value: "Narrative system", label: "for forfattarar og forlag" },
-      { value: "Seks romanar", label: "som Elian Voigt" },
+      { value: "Seks bøker", label: "som Elian Voigt" },
       { value: "Tolv språk", label: "i aktiv studie" },
     ],
     formaetrix: {

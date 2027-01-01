@@ -135,6 +135,12 @@ export default function PressPage() {
                 </li>
               ))}
             </ul>
+            <p>
+              <em>Liminal 18:17</em> is forthcoming, with advance reader copies available.
+            </p>
+            <a className={styles.download} href="mailto:me@ryanpyles.com?subject=Advance%20copy%20request%3A%20Liminal%2018%3A17">
+              Request an advance copy →
+            </a>
             <a className={styles.download} href={press.authorPage} target="_blank" rel="noopener noreferrer">
               Elian Voigt on Amazon →
             </a>

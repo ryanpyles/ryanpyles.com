@@ -21,6 +21,7 @@ h2{font:700 9pt monospace;letter-spacing:.14em;text-transform:uppercase;margin:2
 <h2>One person, three names</h2>${list(press.names.map((n) => `<b>${n.name}</b>: ${esc(n.role)}`))}
 <h2>Interview topics</h2>${list(press.topics.map(esc))}
 <h2>Books (as Elian Voigt, FORMÆTRIX)</h2>${list(press.books.map((b) => `<i>${esc(b.title)}</i>${b.isbn ? ` · ISBN ${b.isbn}` : ""} · <a href="${b.url}">${b.url}</a>`))}
+<p><i>Liminal 18:17</i>: forthcoming. Advance reader copies available on request.</p>
 <h2>Links</h2>${list(["https://ryanpyles.com/press", "https://www.elianvoigt.com", "https://www.formaetrix.com", press.authorPage])}
 <h2>Photos (in the ZIP, retouched)</h2><p>Credit: Courtesy of Ryan J. Pyles / FORMÆTRIX.</p>`;
 

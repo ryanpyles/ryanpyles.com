@@ -30,6 +30,8 @@ export interface Book {
   priceHigh?: number;
   publishDate?: string;
   status?: BookStatus;
+  /** Set on a forthcoming title once advance reader copies can be requested. */
+  advanceCopies?: boolean;
   /** Path to cover image in /public — omit for forthcoming titles without a cover yet. */
   coverImage?: string;
   /** Secondary edition cover (e.g. the print/paperback art) when it differs from the primary. */
